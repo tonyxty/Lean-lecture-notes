@@ -1,0 +1,10 @@
+import PipelineExamples.MonadTransformers
+import PipelineExamples.CoreObjects
+import PipelineExamples.SourceJourney
+import PipelineExamples.LocalProbes
+import PipelineExamples.Parsing
+import PipelineExamples.CommandElaboration
+import PipelineExamples.TermElaboration
+import PipelineExamples.MetaCore
+import PipelineExamples.Tactic
+import PipelineExamples.WrappingUp

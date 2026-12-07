@@ -1,0 +1,18 @@
+.DS_Store
+.lake/
+/build/
+/site/
+/.next/
+node_modules/
+.env*
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+
+# Vim
+*.sw?
+*~
+.netrwhist
+Session.vim
+Sessionx.vim
+[._]*.un~

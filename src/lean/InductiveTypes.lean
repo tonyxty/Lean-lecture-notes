@@ -1,0 +1,9 @@
+import InductiveTypes.TypesAndJudgments
+import InductiveTypes.Constructors
+import InductiveTypes.Elimination
+import InductiveTypes.RuleGeneration
+import InductiveTypes.IndexedInductiveFamilies
+import InductiveTypes.InductivePropositions
+import InductiveTypes.EqualityAsInductiveFamily
+import InductiveTypes.ConstructorDiscriminationAndInjectivity
+import InductiveTypes.WellFoundedRecursion

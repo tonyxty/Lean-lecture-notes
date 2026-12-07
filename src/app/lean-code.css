@@ -1,0 +1,192 @@
+/*
+ * Styles for @initial-algebra/lean-code. Consumers may override the custom
+ * properties on .lean-block and .lean-tooltip; the fallbacks make the source
+ * package usable without the lecture site's palette or font stack.
+ */
+
+.lean-block,
+.lean-tooltip {
+  --lean-code-muted: var(--muted, #6e7781);
+  --lean-code-keyword: var(--tok-keyword, #0f4c81);
+  --lean-code-literal: var(--tok-literal, #8b2252);
+  --lean-code-sort: var(--tok-sort, #6f42c1);
+  --lean-code-operator: var(--tok-operator, #57606a);
+  --lean-code-comment: var(--tok-comment, #6e7781);
+  --lean-code-focus-bg: var(--focus-bg, #fff3bf);
+  --lean-code-warning: var(--sev-warning, #9a6700);
+  --lean-code-error: var(--sev-error, #cf222e);
+  --lean-code-sans: var(--sans, sans-serif);
+  --lean-code-mono: var(--mono, monospace);
+  margin: 1.25rem 0;
+}
+
+.lean-code {
+  font-family: var(--lean-code-mono);
+  font-size: 0.85rem;
+}
+
+.lean-code pre {
+  margin: 0;
+  padding: 4px 6px;
+  overflow-x: auto;
+}
+
+.lean-code pre code {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.lean-code .cm-scroller,
+.lean-tooltip {
+  font-family: var(--lean-code-mono);
+}
+
+.lean-code .cm-editor.cm-focused {
+  outline: none;
+}
+
+/* A read-only block starts with its selection on line 1. */
+.lean-code .cm-activeLine,
+.lean-code .cm-activeLineGutter {
+  background: transparent;
+}
+
+/* Token classes: which of these assign a color is mirrored by the `colored`
+   flag in theme.ts; change both together. */
+.tok-keyword {
+  color: var(--lean-code-keyword);
+}
+
+.tok-var {
+  font-style: italic;
+}
+
+.tok-literal {
+  color: var(--lean-code-literal);
+}
+
+.tok-sort {
+  color: var(--lean-code-sort);
+}
+
+.tok-operator,
+.tok-punct {
+  color: var(--lean-code-operator);
+}
+
+.tok-comment {
+  color: var(--lean-code-comment);
+  font-style: italic;
+}
+
+.tok-focus {
+  background: var(--lean-code-focus-bg);
+}
+
+.rb-1 {
+  color: #b8860b;
+}
+
+.rb-2 {
+  color: #9932cc;
+}
+
+.rb-3 {
+  color: #4682b4;
+}
+
+.occ-highlight {
+  border-radius: 2px;
+  background: rgba(27, 31, 36, 0.09);
+}
+
+.hover-range {
+  border-radius: 2px;
+  background: rgba(9, 105, 218, 0.14);
+}
+
+.lean-lens {
+  padding: 0 8px 2px 24px;
+  color: var(--lean-code-muted);
+  font-size: 0.85em;
+  white-space: pre-wrap;
+}
+
+.lean-lens-warning {
+  color: var(--lean-code-warning);
+}
+
+.lean-lens-error {
+  color: var(--lean-code-error);
+}
+
+.cm-lineNumbers .gutter-sev-info {
+  background: #ddf4ff;
+}
+
+.cm-lineNumbers .gutter-sev-warning {
+  background: #fff8c5;
+}
+
+.cm-lineNumbers .gutter-sev-error {
+  background: #ffebe9;
+}
+
+.msg-underline-info {
+  text-decoration: underline dotted var(--lean-code-muted);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.msg-underline-warning {
+  text-decoration: underline dotted var(--lean-code-warning);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.msg-underline-error {
+  text-decoration: underline dotted var(--lean-code-error);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.lean-tooltip {
+  max-width: 40rem;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.85rem;
+}
+
+.lean-tooltip-code {
+  white-space: pre-wrap;
+}
+
+.lean-tooltip-docs {
+  color: var(--lean-code-comment);
+  font-family: var(--lean-code-sans);
+}
+
+.lean-tooltip-docs p,
+.lean-tooltip-docs ul,
+.lean-tooltip-docs ol {
+  margin: 0.25rem 0;
+}
+
+.lean-tooltip-docs pre {
+  margin: 0.25rem 0;
+  padding: 0.25rem 0.5rem;
+  overflow-x: auto;
+}
+
+.lean-tooltip-message {
+  color: var(--lean-code-muted);
+  white-space: pre-wrap;
+}
+
+.lean-tooltip-message.lean-lens-warning {
+  color: var(--lean-code-warning);
+}
+
+.lean-tooltip-message.lean-lens-error {
+  color: var(--lean-code-error);
+}

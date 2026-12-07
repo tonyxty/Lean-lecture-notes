@@ -1,0 +1,27 @@
+name = "course-notes"
+version = "0.1.0"
+defaultTargets = [
+  "InductiveTypes",
+  "LeanJsonValidator",
+  "PipelineExamples",
+]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "leanCodeBook"
+git = "https://github.com/alissa-tung/lean-code-book"
+rev = "417ac17899abbe415723a6edfa74aa2914e0530d"
+
+[[lean_lib]]
+name = "InductiveTypes"
+globs = ["InductiveTypes", "InductiveTypes.+"]
+
+[[lean_lib]]
+name = "LeanJsonValidator"
+globs = ["LeanJsonValidator", "LeanJsonValidator.+"]
+
+[[lean_lib]]
+name = "PipelineExamples"
+globs = ["PipelineExamples", "PipelineExamples.+"]
