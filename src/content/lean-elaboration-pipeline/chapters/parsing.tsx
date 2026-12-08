@@ -5,7 +5,9 @@ export const chapter: Chapter = {
   slug: "parsing",
   sourceModule: "PipelineExamples.Parsing",
   title: "Parsing: text becomes command Syntax",
-  quote: "“The limits of my language mean the limits of my world.”",
+  quote: "“Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.”",
+  quoteLanguage: "de",
+  quoteTranslation: "“The limits of my language mean the limits of my world.”",
   quoteSource: "Ludwig Wittgenstein, Tractatus Logico-Philosophicus, 5.6",
   body: (
     <>

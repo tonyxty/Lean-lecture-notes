@@ -5,7 +5,9 @@ export const chapter: Chapter = {
   slug: "command-elaboration",
   sourceModule: "PipelineExamples.CommandElaboration",
   title: "Command elaboration: declarations change the environment",
-  quote: "“The beginning in every task is the chief thing.”",
+  quote: "« Ἆρ᾽ οὖν οὐκ οἶσθ᾽ ὅτι παντὸς ἔργου ἀρχὴ μέγιστον; »",
+  quoteLanguage: "grc",
+  quoteTranslation: "“The beginning in every task is the chief thing.”",
   quoteSource: "Plato, Republic, 377a",
   body: (
     <>

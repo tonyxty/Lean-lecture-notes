@@ -27,7 +27,14 @@ export function CourseLibrary() {
                   <strong>{book.title}</strong>
                   {preface.quote ? (
                     <figure className="book-quote">
-                      <blockquote>{preface.quote}</blockquote>
+                      <blockquote lang={preface.quoteLanguage}>
+                        {preface.quote}
+                      </blockquote>
+                      {preface.quoteTranslation ? (
+                        <p className="quote-translation" lang="en">
+                          {preface.quoteTranslation}
+                        </p>
+                      ) : null}
                       <figcaption>{preface.quoteSource}</figcaption>
                     </figure>
                   ) : null}

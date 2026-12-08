@@ -5,7 +5,9 @@ export const chapter: Chapter = {
   slug: "source-journey",
   sourceModule: "PipelineExamples.SourceJourney",
   title: "The journey of source text",
-  quote: "“A journey of a thousand li begins beneath one’s feet.”",
+  quote: "「千里之行，始於足下。」",
+  quoteLanguage: "zh-Hant",
+  quoteTranslation: "“A journey of a thousand li begins beneath one’s feet.”",
   quoteSource: "Laozi, Tao Te Ching, ch. 64",
   body: (
     <>

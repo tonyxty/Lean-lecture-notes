@@ -5,7 +5,10 @@ export const chapter: Chapter = {
   slug: "local-probes",
   sourceModule: "PipelineExamples.LocalProbes",
   title: "Local probes: parsing and expressions",
-  quote: "“The most beautiful thing we can experience is the mysterious.”",
+  quote: "“Das Schönste, was wir erleben können, ist das Geheimnisvolle.”",
+  quoteLanguage: "de",
+  quoteTranslation:
+    "“The most beautiful thing we can experience is the mysterious.”",
   quoteSource: "Albert Einstein, The World as I See It",
   body: (
     <>

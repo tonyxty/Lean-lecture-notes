@@ -6,7 +6,9 @@ export const chapter: Chapter = {
   slug: "constructor-discrimination-and-injectivity",
   sourceModule: "InductiveTypes.ConstructorDiscriminationAndInjectivity",
   title: "Constructor Discrimination and Injectivity",
-  quote: "“From one thing, know ten thousand things.”",
+  quote: "「一よりして万を知る事。」",
+  quoteLanguage: "ja",
+  quoteTranslation: "“From one thing, know ten thousand things.”",
   quoteSource: "Miyamoto Musashi, The Book of Five Rings",
   body: (
     <>

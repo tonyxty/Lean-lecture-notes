@@ -9,7 +9,9 @@ export const chapter: Chapter = {
   slug: "constructors",
   sourceModule: "InductiveTypes.Constructors",
   title: "Defining Data with Constructors",
-  quote: "“The beginning is the most important part of any work.”",
+  quote: "« Ἆρ᾽ οὖν οὐκ οἶσθ᾽ ὅτι παντὸς ἔργου ἀρχὴ μέγιστον; »",
+  quoteLanguage: "grc",
+  quoteTranslation: "“The beginning is the most important part of any work.”",
   quoteSource: "Plato, Republic",
   body: (
     <>

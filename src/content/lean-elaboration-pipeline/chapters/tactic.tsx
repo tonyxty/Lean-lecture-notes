@@ -6,6 +6,9 @@ export const chapter: Chapter = {
   sourceModule: "PipelineExamples.Tactic",
   title: "TacticM: proof goals as elaboration state",
   quote:
+    "« Diviser chacune des difficultés que j’examinerais, en autant de parcelles qu’il se pourrait. »",
+  quoteLanguage: "fr",
+  quoteTranslation:
     "“Divide each of the difficulties under examination into as many parts as possible.”",
   quoteSource: "René Descartes, Discourse on the Method",
   body: (

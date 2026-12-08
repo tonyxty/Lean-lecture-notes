@@ -566,9 +566,18 @@ th {
 
 .book-quote blockquote {
   margin: 0;
-  color: var(--muted);
+  color: var(--ink);
   font-size: 1.18rem;
   font-style: normal;
+}
+
+.quote-translation {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.78rem;
+  font-style: italic;
+  line-height: 1.4;
 }
 
 .book-quote figcaption {
@@ -598,7 +607,7 @@ th {
 
 .chapter-quote blockquote {
   margin: 0;
-  color: var(--muted);
+  color: var(--ink);
   font-style: normal;
 }
 
@@ -623,6 +632,10 @@ th {
 
 .book-card .book-quote blockquote {
   font-size: 1rem;
+}
+
+.book-card .quote-translation {
+  font-size: 0.72rem;
 }
 
 .chapter-nav {

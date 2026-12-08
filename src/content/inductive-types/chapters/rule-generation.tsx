@@ -6,7 +6,9 @@ export const chapter: Chapter = {
   slug: "rule-generation",
   sourceModule: "InductiveTypes.RuleGeneration",
   title: "From Inductive Declarations to Rules",
-  quote: "“The whole is something besides the parts.”",
+  quote: "« Τὸ ὅλον τι παρὰ τὰ μόρια. »",
+  quoteLanguage: "grc",
+  quoteTranslation: "“The whole is something besides the parts.”",
   quoteSource: "Aristotle, Metaphysics",
   body: (
     <>

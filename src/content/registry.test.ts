@@ -20,6 +20,16 @@ describe("book registry", () => {
         expect(new Set(slugs).size).toBe(slugs.length);
       });
 
+      it("pairs every translation with a language-tagged original", () => {
+        for (const chapter of pages) {
+          if (chapter.quoteTranslation === undefined) continue;
+          expect(chapter.quoteLanguage, chapter.slug).toBeTruthy();
+          expect(chapter.quoteTranslation, chapter.slug).not.toBe(
+            chapter.quote,
+          );
+        }
+      });
+
       for (const chapter of pages) {
         if (chapter.sourceModule === undefined) continue;
         it(`${chapter.slug} links to an existing Lean module`, () => {

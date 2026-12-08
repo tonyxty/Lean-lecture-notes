@@ -5,7 +5,9 @@ export const chapter: Chapter = {
   slug: "term-elaboration",
   sourceModule: "PipelineExamples.TermElaboration",
   title: "Term elaboration: Syntax becomes Expr",
-  quote: "“The meaning of a word is its use in the language.”",
+  quote: "„Die Bedeutung eines Wortes ist sein Gebrauch in der Sprache.“",
+  quoteLanguage: "de",
+  quoteTranslation: "“The meaning of a word is its use in the language.”",
   quoteSource: "Ludwig Wittgenstein, Philosophical Investigations, §43",
   body: (
     <>

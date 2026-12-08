@@ -45,7 +45,14 @@ export function ChapterPage({
         </div>
         {chapter.quote ? (
           <figure className="chapter-quote chapter-page-quote">
-            <blockquote>{chapter.quote}</blockquote>
+            <blockquote lang={chapter.quoteLanguage}>
+              {chapter.quote}
+            </blockquote>
+            {chapter.quoteTranslation ? (
+              <p className="quote-translation" lang="en">
+                {chapter.quoteTranslation}
+              </p>
+            ) : null}
             <figcaption>{chapter.quoteSource}</figcaption>
           </figure>
         ) : null}
