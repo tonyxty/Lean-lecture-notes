@@ -2,7 +2,7 @@
   "name": "@tonyxty/lean-course-notes",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@11.13.1",
+  "packageManager": "pnpm@12.28.0",
   "scripts": {
     "site": "node scripts/build.mjs site",
     "data": "node scripts/build.mjs data",
